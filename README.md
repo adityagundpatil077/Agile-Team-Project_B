@@ -12,4 +12,4 @@ collaboration and version control.
 -Markdown
 ## Branchin Strategy
 -main: stable code
--feature branchs:individual features
+-feature branchs:individual features.
